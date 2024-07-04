@@ -23,6 +23,20 @@ WantedBy=multi-user.target
 * `sudo journalctl -u GetEmployee` to check log file.
 * `sudo systemctl stop GetEmployee` stop service.
 
+# Cron Job : Crontab
+```
+ Example of job definition:
+ .---------------- minute (0 - 59)
+ |  .------------- hour (0 - 23)
+ |  |  .---------- day of month (1 - 31)
+ |  |  |  .------- month (1 - 12) OR jan,feb,mar,apr ...
+ |  |  |  |  .---- day of week (0 - 6) (Sunday=0 or 7)
+ |  |  |  |  |
+ *  *  *  *  * user-name  command to be executed
+```
+
+* `* * * * * ./Documents/netcore/Go_Projects/Services/Cron/HelloCron` this command will run HelloCron go build file in the duration of every 1 sec.
+
 
 
 
