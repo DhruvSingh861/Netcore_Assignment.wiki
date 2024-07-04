@@ -23,14 +23,6 @@ WantedBy=multi-user.target
 * `sudo journalctl -u GetEmployee` to check log file.
 
 
-## Docker Installation on Ubuntu
-* `sudo apt-get update`
-* `sudo apt install docker.io`
-* `sudo systemctl enable docker`start docker.
-* `sudo docker run hello-world` to test if installation is done correctly, "Hello from Docker" should be printed.
-* `docker --help` get commands used
-
-
 
 
 
