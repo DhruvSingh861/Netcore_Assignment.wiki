@@ -21,6 +21,7 @@ WantedBy=multi-user.target
 * `sudo systemctl start GetEmployee` start the service
 * `sudo systemctl status GetEmployee` check status of your service.  
 * `sudo journalctl -u GetEmployee` to check log file.
+* `sudo systemctl stop GetEmployee` stop service.
 
 
 
